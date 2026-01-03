@@ -1,0 +1,456 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+p,h1,h2,h3,h4,h5,h6,ul,li{
+     margin: 0;
+    padding: 0;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+/* 
+-------fonts--------
+font-family: "Open-Sans", sans-serif;
+font-family: 'MyRiyad-pro';
+font-family: "Oswald", sans-serif;
+*/
+
+@font-face {
+    font-family: 'MyRiyad-pro';
+    src: url('fonts/MYRIADPRO-REGULAR.OTF') format('truetype');
+}
+
+/* top ber css start */
+.topber{
+    background-color: #0872b9;
+    height: 32px;
+}
+.welcome-text{
+    color: #a1c2d9;
+    font-size: 20px;
+    font-family: "Open-Sans", sans-serif;
+}
+.icon{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+.social-icon{
+    display: inline-flex;
+}
+.social-icon li{
+    margin-left: 25px;
+}
+.social-icon li a{
+    color: #e7e7e7;
+    transition: all ease-in-out 0,2s;
+}
+.social-icon li a:hover{
+    color: #353535;
+    transition: all ease-in-out 0,2s;
+}
+/* top ber css end */
+
+/* navigation ber start here */
+.nav-item .nav-link:hover{
+    color: #0872b9;
+    }
+.nav-item .active{
+     color: #0872b9 !important;
+    }
+/* navigation ber end here */
+
+/* banner part css */
+.banner-main{
+    background-image: url(../imag/benner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}    
+.banner-overly{
+    padding: 90px;
+    background-color: rgba(0, 0, 0, 0.6);
+}
+.banner-content{
+    text-align: right;
+}
+.banner-content h2{
+    font-family: "Oswald", sans-serif;
+    font-weight: 400px;
+    font-size: 30px;
+    color: #ffffff;
+}
+.banner-content h1{
+    font-family: "Oswald", sans-serif;
+    font-weight: 700px;
+    font-size: 40px;
+    color: #ffffff;
+}    
+.banner-content p{
+    font-family: "Open-Sans", sans-serif;
+    font-weight: 400px;
+    font-size: 13px;
+    color: #ffffff;
+    margin-top: 30px;
+} 
+.button-group button{
+    font-family: "Oswald", sans-serif;
+    font-size: 14px;
+    font-weight: 600px;
+    padding: 10px 20px;
+    margin-top: 30px;
+    background-color: transparent;
+    border: 2px solid #ffffff;
+    color: #ffffff;
+    margin-left: 20px;
+}   
+.button-group button:hover{
+    background-color: #0872b9;
+    border: 2px solid #0872b9;
+    transition: all ease-in-out 0,2s;
+}
+/* banner part css */
+
+/* common heding start here */
+.common-heading{
+    margin: 60px 0 40px;
+    font-family: "Oswald", sans-serif;
+    font-weight: 500px;
+    font-size: 24px;
+}
+.common-heading p{
+    position: relative;
+}
+.common-heading p::before{
+    content: "";
+    height: 1px;
+    width: 47px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+}
+.common-heading p::after{
+    content: "";
+    height: 1px;
+    width: 3px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 50.3%;
+}
+.common-heading p span::before{
+    content:"";
+    height: 1px;
+    width: 2px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 50.7%;
+}
+.common-heading p span::after{
+    content:"";
+    height: 1px;
+    width:1px;
+    background-color: #0872b9;
+    position: absolute;
+    bottom: 0;
+    left: 51%;
+}
+/* common heding start here */
+
+/* about part start here */
+.about-content p{
+    margin: 30px 0;
+    text-align: justify;
+    font-family: "Open-Sans", sans-serif;
+    font-weight: 400px;
+    font-size: 13px;
+}
+/* about part end here */
+
+/* service part start here */
+.service-main{
+    background-color: #f1f1f1;
+    padding: 50px 30px 30px 30px;
+    position: relative;
+    margin-top: 60px;
+}
+.service-main h3{
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+.service-main p{
+    font-family: "Open-Sans", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    transition: all ease-in-out 0.3s;
+    color: #555555;
+}
+.ser-one{
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    background-color:white;
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ser-two{
+    height: 75px;
+    width: 75px;
+    border-radius: 50%;
+    background-color:#f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+.ser-three{
+    height: 69px;
+    width: 69px;
+    border: 3px solid white;
+    border-radius: 50%;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+.service-main:hover{
+    box-shadow: -1px 0px 20px -3px rgba(0, 0, 0, 0.75);
+    transition: all ease-in-out 0.3s;
+}
+.service-main:hover .ser-two{
+    background-color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+.service-main:hover .ser-three{
+    background-color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+/* service part end here */
+
+/* portfolio part start here */
+.portfolio-img{
+    margin-bottom: 20px;
+    position: relative;
+    overflow: hidden;
+}
+.portfolio-overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: scale(0);
+    height: 100%;
+    width: 100%;
+    background-color:rgba(0, 0, 0, 0.7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+
+.link-shape{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #5bc5f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.portfolio-img:hover .portfolio-overlay{
+    transform: scale(1);
+    transition: all ease-in-out 0.3s;
+}
+/* portfolio part end here */
+
+/* team part start here */
+.team-img{
+    background-color: #f1f1f1;
+    position: relative;
+    overflow: hidden;
+    height: 380px;
+}
+.team-content h3{
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: #353535;
+    text-align: center;
+    margin-top: 10px;
+}
+.team-content p{
+    font-family: "Oswald", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #555555;
+    text-align: center;
+    margin-top: 10px;
+}
+.img-overlay{
+    position: absolute;
+    height: 100%;
+    width: 40%;
+    background-color: rgba(0, 0, 0, 0.6);
+    top: 0;
+    right:-100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all ease-in-out 0.3s;
+}
+.team-main:hover .img-overlay{
+    right: 0;
+    transition: all ease-in-out 0.3s;
+}
+.team-content h3{
+    transition: all ease-in-out 0.3s;
+}
+.team-main:hover .team-content h3{
+    color: #5bc5f4;
+    transition: all ease-in-out 0.3s;
+}
+.img-overlay ul li {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    border: 2px solid #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 15px 0;
+}
+.img-overlay ul li:hover{
+    background-color: #5bc5f4;
+    border: 2px solid #5bc5f4;
+}
+.img-overlay ul li a{
+    color: #f1f1f1;
+}
+/* team part end here */
+
+/* testimonial part start here */
+.testimonial-content{
+    background-color: #f1f1f1;
+    padding: 22px;
+    margin-top: 36px;
+    position:relative
+}
+.piramid{
+    position: absolute;
+    top: 0%;
+    left: 50%;
+    transform: translate(-50%,-50%) rotate(45deg);
+    height: 30px;
+    width: 30px;
+    background-color: #f1f1f1;
+    z-index: -1;
+}
+.testimonial-content h3{
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    color: #353535;
+    margin-bottom: 10px;
+}
+.testimonial-content ul{
+    color: #5bc5f4;
+    margin-bottom: 10px;
+}
+.testimonial-content h4{
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+.testimonial-content p{
+    font-family: "Oswald", sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    color: #555555;
+}
+/* testimonial part end here */
+
+/* fotter part start here */
+footer{
+    background-color: #353535;
+    margin-top: 60px ;
+    color: #f1f1f1;
+    padding-bottom: 20px;
+}
+.fotter-fast{
+    padding-top: 20px;
+}
+.fotter-fast p{
+    font-size: 13px;
+    margin-top: 30px;
+    line-height: 32px;
+}
+.footer-common-heading{
+    font-family: "Oswald", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+}
+.footer-second{
+    padding-top: 30px;
+}
+.footer-contact{
+    margin-top: 30px;
+}
+.footer-second p{
+    font-family: "Open-Sans", sans-serif;
+    font-size: 13px;
+    font-family: 400px;
+}
+.footer-third{
+    padding-top: 30px;
+}
+.footer-third ul{
+    margin-top: 30px;
+}
+.footer-third ul li{
+    margin-bottom: 20px;
+}
+.footer-third ul li:hover{
+    color: #5bc5f4;
+}
+.footer-third ul li a{
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+.footer-third ul li a:hover{
+    color: #5bc5f4;
+}
+.footer-fourth{
+    padding-top: 30px;
+}
+.flickr-photo{
+    margin-top: 30px;
+}
+.footer-last{
+    text-align: center;
+    padding: 10px;
+    background-color: #555555;
+    color: #f1f1f1;
+}
+.footer-last p{
+    font-size: 13px;
+}
+.footer-last a{
+    font-size: 16px;
+    color: aqua;
+}
+/* fotter part end here */
